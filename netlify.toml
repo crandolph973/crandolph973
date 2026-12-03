@@ -1,0 +1,6 @@
+# This repository has no framework, package manager or build step:
+# it only contains a README.md (a GitHub profile repository).
+# Netlify publishes the repository root as-is.
+[build]
+  publish = "."
+  command = ""
